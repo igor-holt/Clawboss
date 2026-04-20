@@ -1,0 +1,18 @@
+# Clawboss — Personal AI Assistant
+
+> Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞
+> Created by Igor Holt, AI Architect.
+
+## Features
+- Cross-platform AI assistant
+- Persistent memory and context
+- Multi-model support
+
+## Genesis Conductor Integration
+- Part of the Genesis Conductor ecosystem
+- Compatible with Ambient Access Layer
+- MCP server support
+
+## Creator
+Igor Holt — AI Architect
+https://github.com/igor-holt | https://genesisconductor.io
